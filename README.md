@@ -79,7 +79,7 @@ You then find **Amanat Backup** in the Start menu.
 Each release lists the file's SHA-256 checksum. In PowerShell:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\AmanatBackup-1.0.0-Setup.exe" -Algorithm SHA256
+Get-FileHash "$env:USERPROFILE\Downloads\AmanatBackup-1.2.0-Setup.exe" -Algorithm SHA256
 ```
 
 The value shown must match the one on the Releases page exactly.
@@ -90,7 +90,7 @@ The value shown must match the one on the Releases page exactly.
 
 | Command | Effect |
 |---|---|
-| `AmanatBackup-1.0.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES` | silent install for all users |
+| `AmanatBackup-1.2.0-Setup.exe /VERYSILENT /SUPPRESSMSGBOXES` | silent install for all users |
 | `… /VERYSILENT /SUPPRESSMSGBOXES /DIR="D:\Programs\Amanat Backup"` | silent install into another folder |
 | `… /CURRENTUSER` | install for the current Windows user only, without administrator rights |
 | `"C:\Program Files\Amanat Backup\unins000.exe" /VERYSILENT` | silent uninstall |
@@ -292,8 +292,8 @@ More answers are in the program: press **F1** or open **Help**.
 
 **Mikrotronics Pakistan**
 
-- E-mail: [amanat@mikro.pk](mailto:amanat@mikro.pk)
-- Website: [amanat.mikro.pk](https://amanat.mikro.pk)
+- E-mail: [info@amanatbackup.com](mailto:info@amanatbackup.com)
+- Website: [amanatbackup.com](https://amanatbackup.com)
 - Phone, WhatsApp, prices and payment details: in the program under
   **Help → Contact and payment**
 
